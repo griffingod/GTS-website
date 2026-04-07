@@ -1,5 +1,3 @@
-# GTS-website
-Website for my company
 <!DOCTYPE html>
 <html lang="en">
 <head>
